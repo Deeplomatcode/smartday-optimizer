@@ -1,42 +1,68 @@
-# smartday-optimizer
-AI-powered productivity tool built using Amazon Bedrock’s PartyRock platform to help users manage time and tasks efficiently.
-# SmartDay Optimizer
+# SmartDay Optimizer – AI Productivity Workflow Tool
 
-🔗 [Live Demo](https://partyrock.aws/u/DeeplomatProject/H1sRjlsEU/SmartDay-Optimizer)
+An AI-powered productivity assistant built using Amazon Bedrock’s PartyRock platform to generate structured daily plans and task prioritisation strategies using Generative AI.
 
-#About the Project
+---
 
-SmartDay Optimizer is a simple AI-powered tool I built using **Amazon PartyRock**. It helps users plan their day, prioritize tasks, and stay productive using Generative AI.
+## Overview
 
-Technologies Used
+SmartDay Optimizer demonstrates how Generative AI can be applied to real-world productivity workflows. The application leverages prompt engineering and foundation model capabilities within Amazon Bedrock (PartyRock) to generate structured daily task plans and prioritisation recommendations.
+
+The solution illustrates practical AI integration for workflow optimisation without requiring traditional backend infrastructure.
+
+---
+
+## Core Capabilities
+
+- AI-generated daily scheduling plans
+- Intelligent task prioritisation
+- Focus and time allocation suggestions
+- Prompt-driven workflow structuring
+- Rapid deployment using low-code cloud tooling
+
+---
+
+## Technology Stack
 
 - Amazon Bedrock (PartyRock)
-- Generative AI
-- No-code/Low-code platform
+- Foundation Models via Generative AI
+- Prompt engineering design patterns
+- Cloud-hosted AI application environment
 
-Features
+---
 
-- AI-generated daily plans
-- Task prioritization
-- Focus and time management assistance
+## Architectural Perspective
 
-Screenshot
+While built using a low-code interface, this project demonstrates:
 
-![SmartDay Optimizer Screenshot](https://partyrock.aws/u/DeeplomatProject/H1sRjlsEU/SmartDay-Optimizer/snapshot/lgBMtGqZ0)
+- Structured prompt design for consistent AI outputs
+- Workflow modelling through AI orchestration
+- Application-layer AI integration without infrastructure overhead
+- Scalable AI enablement via managed cloud services
 
-What I Learned
+---
 
-- How to use Amazon PartyRock to build AI tools  
-- How to structure a productivity app using prompts  
-- How to share and document cloud-based projects
+## Business Use Cases
 
-Future Ideas
+- Personal productivity optimisation
+- Founder daily planning
+- Team task structuring
+- AI-enabled workflow assistants
+- SaaS productivity feature prototyping
 
-- Add integration with Google Calendar  
-- Improve UI design  
-- Add voice assistant features
+---
 
-Contact
+## Potential Extensions
 
-Created by **Mohammed Bakare**  
-[LinkedIn](https://www.linkedin.com/in/mohammed-bakare-94a655288) | [GitHub](https://github.com/Deeplomatcode)
+- Calendar API integration (Google / Outlook)
+- Persistent user state storage
+- Multi-user workflow support
+- Integration with enterprise task management systems
+
+---
+
+## Author
+
+Mohammed Bakare  
+AWS Certified Cloud Practitioner  
+LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288
