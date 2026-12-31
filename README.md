@@ -23,5 +23,5 @@ A generative AI app that turns a list of tasks into a prioritised daily plan.
 
 ## Author
 
-Mohammed Bakare, AWS Certified Solutions Architect – Associate  
+Mohammed Bakare, AWS Certified Cloud Practitioner  
 LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288
